@@ -1,0 +1,7 @@
+interface:
+  display_name: "PPT to Editable"
+  short_description: "Make one-image slides editable."
+  default_prompt: "Use $ppt-to-editable to convert this slide image into a one-page editable PPTX."
+
+policy:
+  allow_implicit_invocation: true

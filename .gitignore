@@ -1,0 +1,10 @@
+test-output/
+mvp-cognitive-slide/
+*.tmp
+*.log
+*.pptx
+*.png
+*.jpg
+*.jpeg
+*.webp
+!skills/**/assets/**
